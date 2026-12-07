@@ -41,6 +41,18 @@
         let h2 = document.querySelector('h2');
         let prev_src = img.src;
         let prev_text = h2.innerText;
+        img.addEventListener('mouseover',()=>{
+            img.src = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1NKU1qMwf1P8lTrzi9tVfY_9ZSkPxuQS70M7J3fH7gNqzbVWVhD_BIuA&s=10'
+            h2.innerText = "Vaishno devi in march to oct";
+            img.style.border = "4px solid Red ";
+            h2.style.backgroundColor = " Red";
+        })
+
+        img.addEventListener('mouseleave', () => {
+            img.src = prev_src;
+            h2.innerText = prev_text;
+           
+        })
     </script>
 </body>
 </html>
