@@ -115,8 +115,9 @@ let showData = (movies) => {
     <div class="main"> 
         <div class="hover_effect">
         <img src = ${data.poster_path} />
-
         </div>
+        <h5>${data.title}</h5>
+        <p>${data.release_date}</p>
     </div>
     `)
 }
