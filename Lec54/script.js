@@ -119,7 +119,7 @@ let showData = (movies) => {
         <h5>${data.title}</h5>
         <p>${data.release_date}</p>
     </div>
-    `)
+    `).join("");
 }
 
 showData(movies)

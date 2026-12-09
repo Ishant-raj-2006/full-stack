@@ -2,6 +2,13 @@ body{
     background-color: black;
 color: wheat;
 }
+.main{
+    max-width: 280px;
+    text-align: center;
+}
+body::-webkit-scrollbar{
+    display: none;
+}
 .dom_con{
     display: flex;
     justify-content: center;
@@ -35,3 +42,4 @@ color: wheat;
 .hover_effect:hover.img{
     transform: scale(1.1) translateZ(50px);
 }
+
