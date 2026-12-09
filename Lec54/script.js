@@ -114,10 +114,12 @@ let showData = (movies) => {
     dom_container.innerHTML = movies.map((data)=> `
     <div class="main"> 
         <div class="hover_effect">
-        <img src = ${data.poster_path} />
+        <img class="img" src = ${data.poster_path} />
         </div>
         <h5>${data.title}</h5>
         <p>${data.release_date}</p>
     </div>
     `)
 }
+
+showData(movies)
