@@ -45,3 +45,6 @@ body::-webkit-scrollbar{
 h5{
     font-size: 20px;
 }
+button{
+    font-weight: bold !important;
+}

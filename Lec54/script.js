@@ -123,3 +123,7 @@ let showData = (movies) => {
 }
 
 showData(movies)
+
+// action.addEventListener('click'.at() =>{
+//     let newMovie = movies.filter(movie)=>movie.category == 'Action'
+// })
