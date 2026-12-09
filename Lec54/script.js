@@ -109,3 +109,7 @@ let Animation = document.querySelector('#Animation');
 let Horror = document.querySelector('#Horror');
 let Drama = document.querySelector('#Drama');
 let Sci_fi = document.querySelector('#Sci_fi');
+
+let showData = (movies) => {
+    dom_container.innerHTML = 
+}
