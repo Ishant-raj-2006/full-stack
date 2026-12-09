@@ -112,6 +112,11 @@ let Sci_fi = document.querySelector('#Sci_fi');
 
 let showData = (movies) => {
     dom_container.innerHTML = movies.map((data)=> `
-    
+    <div class="main"> 
+        <div class="hover_effect">
+        <img src = ${data.poster_path} />
+
+        </div>
+    </div>
     `)
 }
