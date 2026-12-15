@@ -16,5 +16,26 @@ switch(option){
         case '2' :
             let CurrencyChoice = prompt("Enter 1 to convert dollar to INR, or  2 to convert INR to dollar. ")
             let exchange = 91;
-            let current = parseFloat (prompt("Enter the amount = "))
+            let amount = parseFloat (prompt("Enter the amount = "))
+            if(CurrencyChoice == '1'){
+                let result = amount*exchange;
+               
+                alert("Result "+result +"INR");
+            }
+            else if(CurrencyChoice == '2'){
+            let result = amount/exchange;
+            }
+            else{
+                alert("Invalide Currency Choice ")
+            }
+            break;
+            case '3' :
+                let kg = parseFloat(prompt("Enter weight in KG = "));
+                alert("Result = "+kg*1000+" Gram");
+                break;
+                case '4':
+                    let temp = parseFloat(prompt("Enter temperature in Celsius. = "));
+                    let res = (temp * 9/5) + 32
+                    alert("result = "+res +" F");
+                    break;
 }
