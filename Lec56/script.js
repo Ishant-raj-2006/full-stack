@@ -7,7 +7,7 @@ switch(option){
         let op = prompt("Enter Your Operations (+ , - , * , / )")
         let result;
         if(op == '+') result = num1 + num2;
-         else if(op == '-') result = num1 - num2;
+        else if(op == '-') result = num1 - num2;
         else if(op == '*') result = num1 * num2;
         else if(op == '/') result = num1 / num2;
 }
