@@ -1,5 +1,6 @@
 // prompt("Hello")
 let option = prompt("Selce option \n 1. Basic Arithmatic(+ , - , * , / ) \n 2. Currency conversion ($ to INR or INR to $)\n 3. Weight conversion (Kg to Grams) \n 4. Temperature conversion: (Celsius to Fahrenheit) \n Intro choice 1, 2, 3, 4  ")
 switch(option){
-    
+    case '1' :
+        let 
 }
