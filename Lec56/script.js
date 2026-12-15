@@ -14,5 +14,7 @@ switch(option){
         break;
 
         case '2' :
-            
+            let CurrencyChoice = prompt("Enter 1 to convert dollar to INR, or  2 to convert INR to dollar. ")
+            let exchange = 91;
+            let current = parseFloat (prompt("Enter the amount = "))
 }
