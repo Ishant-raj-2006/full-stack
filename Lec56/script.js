@@ -10,4 +10,6 @@ switch(option){
         else if(op == '-') result = num1 - num2;
         else if(op == '*') result = num1 * num2;
         else if(op == '/') result = num1 / num2;
+        alert("Result = "+ result);
+        break;
 }
