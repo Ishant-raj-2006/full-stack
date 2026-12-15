@@ -3,4 +3,5 @@ let option = prompt("Selce option \n 1. Basic Arithmatic(+ , - , * , / ) \n 2. C
 switch(option){
     case '1' :
         let num1 = prompt("Enter the first number = ")
+        let num2 = prompt("Enter the 2nd number = ")
 }
