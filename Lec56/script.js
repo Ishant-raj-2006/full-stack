@@ -38,4 +38,5 @@ switch(option){
                     let res = (temp * 9/5) + 32
                     alert("result = "+res +" F");
                     break;
-}
+default("Invalide Choice");
+                }
