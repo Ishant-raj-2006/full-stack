@@ -20,3 +20,16 @@ const playGame = () => {
     });
 };
 
+doHomework()
+.then((res) => {
+    console.log(res);
+    return revision();
+})
+.then((res)=>{
+    console.log(res);
+    return playGame();
+})
+.then((res)=>{
+    console.log(res);
+})
+.catch((err)=> console.log(err));
