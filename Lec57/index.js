@@ -11,3 +11,4 @@ let doHomework = new Promise((resolve,reject)=>{
     }
    },5000); // 5 sec only
 })
+doHomework.then(msg => console.log(msg)).catch(msg => console.log(msg))
