@@ -1,5 +1,5 @@
 let doHomework = new Promise((resolve,reject)=>{
-    let completed = false; // agr hame reject featers test krna hoga toh true false se replace krna hoga
+    let completed = true; // agr hame reject featers test krna hoga toh true false se replace krna hoga
    console.log("Starting the my HomeWork ");
    setTimeout(()=>{
     if(completed){
